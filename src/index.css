@@ -28,12 +28,15 @@
   }
 }
 
-/* Desert Dune Silhouettes */
+/* Smooth Even Bottom Horizon Fade */
 .desert-dunes {
-  background:
-    radial-gradient(ellipse 68% 95% at 15% 100%, #090b0c 60%, transparent 62%),
-    radial-gradient(ellipse 75% 110% at 58% 100%, #060708 58%, transparent 60%),
-    radial-gradient(ellipse 58% 85% at 92% 100%, #0a0c0d 56%, transparent 58%);
+  background: linear-gradient(
+    to top,
+    #07090a 0%,
+    rgba(7, 9, 10, 0.92) 52%,
+    rgba(7, 9, 10, 0.45) 80%,
+    transparent 100%
+  );
 }
 
 /* Subtle architectural arch glow (WMSU Crimson) */
