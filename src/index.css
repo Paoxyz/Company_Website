@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  body {
+    background-color: #0b0d0e;
+    color: #ffffff;
+    font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Desert Dune Silhouettes */
+.desert-dunes {
+  background:
+    radial-gradient(ellipse 68% 95% at 15% 100%, #090b0c 60%, transparent 62%),
+    radial-gradient(ellipse 75% 110% at 58% 100%, #060708 58%, transparent 60%),
+    radial-gradient(ellipse 58% 85% at 92% 100%, #0a0c0d 56%, transparent 58%);
+}
+
+/* Subtle architectural arch glow (WMSU Crimson) */
+.arch-portal-frame {
+  border-radius: 999px 999px 24px 24px;
+  box-shadow:
+    0 0 80px rgba(163, 11, 26, 0.34),
+    inset 0 0 40px rgba(200, 30, 46, 0.18);
+}

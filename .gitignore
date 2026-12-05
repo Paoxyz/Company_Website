@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+*.log
+CSE_website_reference.mp4
+/Eric Fermo.jpg
+/PaoloGarcia.jpg
+/Ralph Kevin Casiraya.jpg
