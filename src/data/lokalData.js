@@ -224,6 +224,11 @@ export const FOUNDERS_DATA = [
     role: 'Co-Founder & CSE Lead',
     bio: 'Leads WonderFilled venture strategy, local vendor partnerships, and product vision in Zamboanga City.',
     image: '/images/eric-fermo.jpg',
+    highlights: [
+      'Leads venture strategy, go-to-market execution, and Zamboanga vendor onboarding.',
+      'Spearheaded problem & prototype validation under the Wadhwani Foundation program.',
+      'BS Computer Science & Engineering, Western Mindanao State University.',
+    ],
   },
   {
     id: 2,
@@ -231,6 +236,11 @@ export const FOUNDERS_DATA = [
     role: 'Co-Founder & Systems Engineer (CSE)',
     bio: 'Architects the interactive discovery map, open-source platform stack, and scalable web infrastructure.',
     image: '/images/paolo-garcia.jpg',
+    highlights: [
+      'Architects the interactive discovery map, frontend experience, and lean web stack.',
+      'Uses open-source tooling to keep operational costs low for small local operators.',
+      'BS Computer Science & Engineering, Western Mindanao State University.',
+    ],
   },
   {
     id: 3,
@@ -238,5 +248,177 @@ export const FOUNDERS_DATA = [
     role: 'Co-Founder & Product Operations (CSE)',
     bio: 'Crafts seamless traveler journeys, user validation research, and local tourism community outreach.',
     image: '/images/ralph-kevin-casiraya.jpg',
+    highlights: [
+      'Directs traveler UX research, connected itinerary flows, and community outreach.',
+      'Coordinates LGU, university, and local hospitality partnerships across Western Mindanao.',
+      'BS Computer Science & Engineering, Western Mindanao State University.',
+    ],
+  },
+];
+
+export const HERO_ZAMBOANGA_PHOTO = {
+  primary:
+    'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Zamboanga_City_Hall_2018.jpg/1280px-Zamboanga_City_Hall_2018.jpg',
+  fallback:
+    'https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1800&q=85',
+};
+
+export const MARQUEE_ITEMS = [
+  'Western Mindanao State University',
+  'Wadhwani Foundation',
+  'Zamboanga City',
+  'Dipolog City',
+  'Dapitan City',
+  'Pagadian City',
+  'Metro Manila',
+  'Cebu City',
+  'Davao City',
+  'OpenStreetMap',
+];
+
+export const PRINCIPLES_ROWS = [
+  {
+    num: '01',
+    title: 'Map-First Local Discovery',
+    summary:
+      'Consolidating scattered blogs, social posts, and outdated reviews into one verified interactive discovery map.',
+    tag: 'Traveler Clarity',
+  },
+  {
+    num: '02',
+    title: 'Accessible Vendor Onboarding',
+    summary:
+      'Built on lean open-source infrastructure so small restaurants, homestays, and guides gain digital visibility affordably.',
+    tag: 'Operator-Friendly',
+  },
+  {
+    num: '03',
+    title: 'Connected Itinerary Planning',
+    summary:
+      'Helping independent travelers (18–35) and families plan stress-free trips with trustworthy, up-to-date local details.',
+    tag: 'Zero Tourist Traps',
+  },
+  {
+    num: '04',
+    title: 'Community-First Economics',
+    summary:
+      'Redirecting domestic tourism revenue directly to small neighborhood entrepreneurs and sustaining traditional crafts.',
+    tag: 'Regional Impact',
+  },
+];
+
+export const CITY_BENTO_ITEMS = [
+  {
+    id: 'zamboanga-photo',
+    type: 'photo',
+    city: 'Zamboanga City',
+    sector: 'Phase I Launch Hub • Maritime & Heritage',
+    image:
+      'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Zamboanga_City_Hall_2018.jpg/1280px-Zamboanga_City_Hall_2018.jpg',
+    fallback:
+      'https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1200&q=80',
+    caption: 'Paseo del Mar, Fort Pilar heritage trails, vinta cruises, and curacha kitchens.',
+  },
+  {
+    id: 'zamboanga-solid',
+    type: 'solid',
+    bg: '#A30B1A',
+    kicker: 'Zamboanga Peninsula',
+    title: 'Direct access to hidden local gems left off mainstream booking sites.',
+    metric: 'Phase I',
+    metricLabel: 'Zamboanga, Dipolog, Dapitan & Pagadian',
+  },
+  {
+    id: 'manila-photo',
+    type: 'photo',
+    city: 'Metro Manila',
+    sector: 'BGC & Makati • Urban Explorers',
+    image:
+      'https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Makati_Skyline_from_Mandaluyong.jpg/1280px-Makati_Skyline_from_Mandaluyong.jpg',
+    fallback:
+      'https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1200&q=80',
+    caption: 'Connecting metropolitan travelers (18–35) seeking authentic regional escapes.',
+  },
+  {
+    id: 'manila-solid',
+    type: 'solid',
+    bg: '#161113',
+    kicker: 'Market Opportunity',
+    title: 'Capturing a growing ₱3.26T Philippine domestic tourism market at 9.7% CAGR.',
+    metric: '₱3.26T',
+    metricLabel: 'PSA Tourism Satellite Account',
+  },
+  {
+    id: 'cebu-photo',
+    type: 'photo',
+    city: 'Cebu City',
+    sector: 'Visayas Corridor • Island Commerce',
+    image:
+      'https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Cebu_IT_Park_skyline.jpg/1280px-Cebu_IT_Park_skyline.jpg',
+    fallback:
+      'https://images.unsplash.com/photo-1540202404-a2f29016b523?auto=format&fit=crop&w=1200&q=80',
+    caption: 'Expanding to boutique island stays, heritage walks, and local artisans.',
+  },
+  {
+    id: 'cebu-solid',
+    type: 'solid',
+    bg: '#5C0811',
+    kicker: 'Lean Marketplace',
+    title: 'Free for travelers to discover and plan, sustained by a fair commission model.',
+    metric: 'Free',
+    metricLabel: 'Zero Fees for Travelers',
+  },
+  {
+    id: 'davao-photo',
+    type: 'photo',
+    city: 'Davao City',
+    sector: 'Mindanao Growth • Eco & Agro-Tourism',
+    image:
+      'https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Davao_City_skyline_2022.jpg/1280px-Davao_City_skyline_2022.jpg',
+    fallback:
+      'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80',
+    caption: 'Highland eco-lodges, artisanal farms, and Mindanao coastal operators.',
+  },
+  {
+    id: 'davao-solid',
+    type: 'solid',
+    bg: '#23191B',
+    kicker: 'Verified Network',
+    title: 'Empowering small tourism operators across Mindanao with real digital presence.',
+    metric: '25,000+',
+    metricLabel: 'Target Early Travelers (SOM)',
+  },
+  {
+    id: 'fort-pilar-photo',
+    type: 'photo',
+    city: 'Fort Pilar Shrine',
+    sector: 'Zamboanga City • Cultural Landmark',
+    image:
+      'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Fort_Pilar_Zamboanga_City.jpg/1024px-Fort_Pilar_Zamboanga_City.jpg',
+    fallback:
+      'https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=1200&q=80',
+    caption: '17th-century heritage fortress, local candle vendors, and guided cultural walks.',
+  },
+  {
+    id: 'dipolog-photo',
+    type: 'photo',
+    city: 'Dipolog & Dapitan',
+    sector: 'Phase II • Zamboanga del Norte',
+    image:
+      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80',
+    fallback:
+      'https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1200&q=80',
+    caption: 'Sunset Boulevard seafood grills, Rizal Shrine trails, and coastal eco-tours.',
+  },
+  {
+    id: 'pagadian-photo',
+    type: 'photo',
+    city: 'Pagadian Bay',
+    sector: 'Phase III • Zamboanga del Sur',
+    image:
+      'https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1200&q=80',
+    fallback:
+      'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80',
+    caption: 'Overlook homestays, Illana Bay boatmen, and authentic regional dining.',
   },
 ];

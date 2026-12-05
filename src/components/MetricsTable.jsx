@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
-import { ArrowRight, Check, MapPin, Star } from 'lucide-react';
+import { ArrowRight, MapPin, Star } from 'lucide-react';
 import { VENDOR_LISTINGS } from '../data/lokalData';
 
 const CITIES = ['all', 'Zamboanga City', 'Dipolog', 'Dapitan', 'Pagadian'];
 
-export default function MetricsTable({ activeCity, onSelectCity, savedIds, onToggleSave }) {
+export default function MetricsTable({ activeCity, onSelectCity }) {
   const [showAll, setShowAll] = useState(false);
 
   const filtered =
@@ -53,66 +53,57 @@ export default function MetricsTable({ activeCity, onSelectCity, savedIds, onTog
             <span>Category</span>
             <span>Destination</span>
             <span>Rating</span>
-            <span className="text-right">Save</span>
+            <span className="text-right">View</span>
           </div>
 
           {/* Rows */}
           <div className="divide-y divide-black/[0.06]">
-            {visibleRows.map((vendor) => {
-              const isSaved = savedIds.includes(vendor.id);
-              return (
-                <div
-                  key={vendor.id}
-                  onClick={() => onToggleSave(vendor)}
-                  className="group grid cursor-pointer grid-cols-[1fr_auto] items-center gap-4 rounded-2xl px-4 py-4 transition-all duration-200 hover:bg-[#FDF2F3] md:grid-cols-[2.2fr_1fr_1.2fr_0.8fr_52px]"
-                >
-                  <div className="flex items-center gap-3.5">
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#C81E2E]/25 bg-[#FDF2F3] text-sm font-bold text-[#A30B1A]">
-                      {vendor.name.charAt(0)}
+            {visibleRows.map((vendor) => (
+              <a
+                key={vendor.id}
+                href="#contact"
+                className="group grid grid-cols-[1fr_auto] items-center gap-4 rounded-2xl px-4 py-4 transition-all duration-200 hover:bg-[#FDF2F3] md:grid-cols-[2.2fr_1fr_1.2fr_0.8fr_52px]"
+              >
+                <div className="flex items-center gap-3.5">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#C81E2E]/25 bg-[#FDF2F3] text-sm font-bold text-[#A30B1A]">
+                    {vendor.name.charAt(0)}
+                  </div>
+                  <div>
+                    <div className="flex flex-wrap items-center gap-2">
+                      <p className="text-sm sm:text-base font-semibold text-[#0B0D0E]">
+                        {vendor.name}
+                      </p>
+                      <span className="rounded-full bg-black/[0.05] px-2.5 py-0.5 text-[11px] font-medium text-black/65">
+                        {vendor.status}
+                      </span>
                     </div>
-                    <div>
-                      <div className="flex flex-wrap items-center gap-2">
-                        <p className="text-sm sm:text-base font-semibold text-[#0B0D0E]">
-                          {vendor.name}
-                        </p>
-                        <span className="rounded-full bg-black/[0.05] px-2.5 py-0.5 text-[11px] font-medium text-black/65">
-                          {vendor.status}
-                        </span>
-                      </div>
-                      <p className="text-xs text-black/55">{vendor.subtitle}</p>
-                    </div>
-                  </div>
-
-                  <div className="hidden md:block">
-                    <span className="inline-flex rounded-full border border-black/10 bg-white px-3 py-1 text-xs font-medium text-[#0B0D0E]">
-                      {vendor.category}
-                    </span>
-                  </div>
-
-                  <div className="hidden items-center gap-1.5 text-sm text-black/65 md:flex">
-                    <MapPin className="h-3.5 w-3.5 text-[#C81E2E]" />
-                    <span>{vendor.city}</span>
-                  </div>
-
-                  <div className="hidden items-center gap-1 text-sm font-semibold text-[#0B0D0E] md:flex">
-                    <Star className="h-3.5 w-3.5 fill-[#C81E2E] text-[#C81E2E]" />
-                    <span>{vendor.rating}</span>
-                  </div>
-
-                  <div className="flex justify-end">
-                    <span
-                      className={`flex h-9 w-9 items-center justify-center rounded-full border transition-all ${
-                        isSaved
-                          ? 'border-[#C81E2E] bg-[#C81E2E] text-white'
-                          : 'border-black/15 bg-white text-[#0B0D0E] group-hover:border-[#C81E2E] group-hover:bg-[#C81E2E] group-hover:text-white'
-                      }`}
-                    >
-                      {isSaved ? <Check className="h-4 w-4" /> : <ArrowRight className="h-4 w-4" />}
-                    </span>
+                    <p className="text-xs text-black/55">{vendor.subtitle}</p>
                   </div>
                 </div>
-              );
-            })}
+
+                <div className="hidden md:block">
+                  <span className="inline-flex rounded-full border border-black/10 bg-white px-3 py-1 text-xs font-medium text-[#0B0D0E]">
+                    {vendor.category}
+                  </span>
+                </div>
+
+                <div className="hidden items-center gap-1.5 text-sm text-black/65 md:flex">
+                  <MapPin className="h-3.5 w-3.5 text-[#C81E2E]" />
+                  <span>{vendor.city}</span>
+                </div>
+
+                <div className="hidden items-center gap-1 text-sm font-semibold text-[#0B0D0E] md:flex">
+                  <Star className="h-3.5 w-3.5 fill-[#C81E2E] text-[#C81E2E]" />
+                  <span>{vendor.rating}</span>
+                </div>
+
+                <div className="flex justify-end">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full border border-black/15 bg-white text-[#0B0D0E] transition-all group-hover:border-[#A30B1A] group-hover:bg-[#A30B1A] group-hover:text-white">
+                    <ArrowRight className="h-4 w-4" />
+                  </span>
+                </div>
+              </a>
+            ))}
           </div>
 
           {/* Footer CTA */}

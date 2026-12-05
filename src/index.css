@@ -43,3 +43,46 @@
     0 0 80px rgba(163, 11, 26, 0.34),
     inset 0 0 40px rgba(200, 30, 46, 0.18);
 }
+
+@keyframes kenBurnsDrift {
+  0% {
+    transform: scale(1.05) translate3d(0%, 0%, 0);
+  }
+  50% {
+    transform: scale(1.13) translate3d(-1.5%, -1%, 0);
+  }
+  100% {
+    transform: scale(1.05) translate3d(0%, 0%, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsDrift 28s ease-in-out infinite;
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

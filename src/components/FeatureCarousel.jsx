@@ -92,12 +92,22 @@ export default function FeatureCarousel() {
       <section className="border-b border-black/[0.07] bg-white py-24 text-[#0B0D0E]">
         <div className="mx-auto w-[92%] max-w-6xl">
           <div className="grid grid-cols-1 items-center gap-10 md:grid-cols-[180px_1fr_180px]">
-            {/* Left Floating Architectural Card */}
-            <div className="hidden h-44 flex-col justify-between rounded-2xl border border-black/10 bg-gradient-to-br from-[#FAF4F5] to-[#F0DFE1] p-4 shadow-sm md:flex">
-              <Landmark className="h-6 w-6 text-[#A30B1A]" />
-              <div>
+            {/* Left Floating Architectural Photo Card */}
+            <div className="relative hidden h-48 overflow-hidden rounded-2xl border border-black/10 bg-[#0B0D0E] text-white shadow-md md:flex md:flex-col md:justify-end p-4">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Fort_Pilar_Zamboanga_City.jpg/1024px-Fort_Pilar_Zamboanga_City.jpg"
+                alt="Fort Pilar Zamboanga"
+                onError={(e) => {
+                  e.currentTarget.src =
+                    'https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=800&q=80';
+                }}
+                className="absolute inset-0 h-full w-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+              <div className="relative z-10">
+                <Landmark className="mb-1.5 h-4 w-4 text-[#F5B7BD]" />
                 <p className="text-xs font-semibold">Fort Pilar</p>
-                <p className="text-[11px] text-black/50">Zamboanga Heritage</p>
+                <p className="text-[11px] text-white/75">Zamboanga Heritage</p>
               </div>
             </div>
 
@@ -115,12 +125,18 @@ export default function FeatureCarousel() {
               </p>
             </div>
 
-            {/* Right Floating Architectural Card */}
-            <div className="hidden h-44 flex-col justify-between rounded-2xl border border-black/10 bg-gradient-to-br from-[#0B0D0E] to-[#2A0A0E] p-4 text-white shadow-sm md:flex">
-              <Compass className="h-6 w-6 text-[#C81E2E]" />
-              <div>
+            {/* Right Floating Architectural Photo Card */}
+            <div className="relative hidden h-48 overflow-hidden rounded-2xl border border-black/10 bg-[#0B0D0E] text-white shadow-md md:flex md:flex-col md:justify-end p-4">
+              <img
+                src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=800&q=80"
+                alt="Zamboanga Peninsula Coast"
+                className="absolute inset-0 h-full w-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+              <div className="relative z-10">
+                <Compass className="mb-1.5 h-4 w-4 text-[#F5B7BD]" />
                 <p className="text-xs font-semibold">Zamboanga Peninsula</p>
-                <p className="text-[11px] text-white/55">Dipolog • Dapitan • Pagadian</p>
+                <p className="text-[11px] text-white/75">Dipolog • Dapitan • Pagadian</p>
               </div>
             </div>
           </div>

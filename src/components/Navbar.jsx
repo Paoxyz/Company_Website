@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import { ChevronDown, Menu, X, Compass, Store, Users, ClipboardList } from 'lucide-react';
+import { ChevronDown, Menu, X, Compass, Store, Users } from 'lucide-react';
 import { DESTINATION_LINKS } from '../data/lokalData';
 
-export default function Navbar({ onSelectCity, itineraryCount, onOpenItinerary }) {
+export default function Navbar({ onSelectCity }) {
   const [scrolled, setScrolled] = useState(false);
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -115,17 +115,6 @@ export default function Navbar({ onSelectCity, itineraryCount, onOpenItinerary }
           <div className="flex items-center gap-3">
             <button
               type="button"
-              onClick={onOpenItinerary}
-              className="hidden sm:inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-3.5 py-2 text-xs font-medium text-white/85 hover:border-[#C81E2E]/60 hover:text-white transition-colors"
-            >
-              Itinerary
-              <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-[#A30B1A] px-1.5 text-[11px] font-bold text-white">
-                {itineraryCount}
-              </span>
-            </button>
-
-            <button
-              type="button"
               onClick={() => setModalOpen(true)}
               className="rounded-full bg-white px-5 py-2.5 text-xs sm:text-sm font-semibold text-[#0B0D0E] shadow-lg transition-all hover:bg-[#C81E2E] hover:text-white"
             >
@@ -216,23 +205,6 @@ export default function Navbar({ onSelectCity, itineraryCount, onOpenItinerary }
                   <p className="text-xs text-white/55">Join our Accessible Vendor Portal</p>
                 </div>
               </a>
-
-              <button
-                type="button"
-                onClick={() => {
-                  setModalOpen(false);
-                  onOpenItinerary();
-                }}
-                className="flex w-full items-center gap-3.5 rounded-2xl border border-white/10 bg-white/[0.04] p-3.5 text-left hover:border-[#C81E2E]/60 hover:bg-[#C81E2E]/10 transition-all"
-              >
-                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 text-[#C81E2E]">
-                  <ClipboardList className="h-4 w-4" />
-                </span>
-                <div>
-                  <p className="text-sm font-semibold">View Saved Trip Itinerary ({itineraryCount})</p>
-                  <p className="text-xs text-white/55">Review or copy your selected spots</p>
-                </div>
-              </button>
 
               <a
                 href="#founders"

@@ -8,30 +8,61 @@ import { STRATEGY_CARDS } from '../data/lokalData';
 gsap.registerPlugin(ScrollTrigger);
 
 function TerrainWaves() {
-  const meshRef = useRef();
+  const matRef = useRef();
 
-  const geometry = useMemo(() => {
-    const geo = new THREE.PlaneGeometry(18, 9, 54, 24);
-    geo.rotateX(-Math.PI / 2.4);
-    return geo;
-  }, []);
+  const uniforms = useMemo(
+    () => ({
+      uTime: { value: 0 },
+      uColorA: { value: new THREE.Color('#0B090A') },
+      uColorB: { value: new THREE.Color('#3B0910') },
+      uAccent: { value: new THREE.Color('#C81E2E') },
+    }),
+    []
+  );
 
   useFrame(({ clock }) => {
-    if (!meshRef.current) return;
-    const t = clock.getElapsedTime();
-    const pos = meshRef.current.geometry.attributes.position;
-    for (let i = 0; i < pos.count; i++) {
-      const x = pos.getX(i);
-      const y = pos.getY(i);
-      const z = Math.sin(x * 0.45 + t * 0.65) * 0.45 + Math.cos(y * 0.6 + t * 0.45) * 0.3;
-      pos.setZ(i, z);
+    if (matRef.current) {
+      matRef.current.uniforms.uTime.value = clock.getElapsedTime();
     }
-    pos.needsUpdate = true;
   });
 
   return (
-    <mesh ref={meshRef} geometry={geometry} position={[0, -1.2, -1]}>
-      <meshBasicMaterial color="#C81E2E" wireframe transparent opacity={0.14} />
+    <mesh rotation={[-Math.PI / 2.5, 0, 0]} position={[0, -1.1, -1]}>
+      <planeGeometry args={[18, 11, 88, 56]} />
+      <shaderMaterial
+        ref={matRef}
+        uniforms={uniforms}
+        transparent
+        side={THREE.DoubleSide}
+        vertexShader={`
+          uniform float uTime;
+          varying vec2 vUv;
+          varying float vElev;
+          void main() {
+            vUv = uv;
+            vec3 p = position;
+            float w1 = sin(p.x * 0.5 + uTime * 0.6) * 0.42;
+            float w2 = cos(p.y * 0.7 + uTime * 0.42) * 0.28;
+            p.z += w1 + w2;
+            vElev = p.z;
+            gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.0);
+          }
+        `}
+        fragmentShader={`
+          uniform vec3 uColorA;
+          uniform vec3 uColorB;
+          uniform vec3 uAccent;
+          varying vec2 vUv;
+          varying float vElev;
+          void main() {
+            float m = clamp((vElev + 0.7) * 0.65, 0.0, 1.0);
+            vec3 col = mix(uColorA, uColorB, m);
+            float sheen = smoothstep(0.65, 0.98, m) * 0.45;
+            col = mix(col, uAccent, sheen * (0.4 + vUv.x * 0.6));
+            gl_FragColor = vec4(col, 0.78);
+          }
+        `}
+      />
     </mesh>
   );
 }
