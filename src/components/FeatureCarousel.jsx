@@ -95,11 +95,11 @@ export default function FeatureCarousel() {
             {/* Left Floating Architectural Photo Card */}
             <div className="relative hidden h-48 overflow-hidden rounded-2xl border border-black/10 bg-[#0B0D0E] text-white shadow-md md:flex md:flex-col md:justify-end p-4">
               <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Fort_Pilar_Zamboanga_City.jpg/1024px-Fort_Pilar_Zamboanga_City.jpg"
-                alt="Fort Pilar Zamboanga"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Fort_Pilar_(2008).jpg?width=800"
+                alt="Fort Pilar in Barangay Rio Hondo, Zamboanga City"
                 onError={(e) => {
                   e.currentTarget.src =
-                    'https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=800&q=80';
+                    'https://commons.wikimedia.org/wiki/Special:FilePath/Fort_Pilar_Altar_of_the_Shrine.jpg?width=800';
                 }}
                 className="absolute inset-0 h-full w-full object-cover"
               />
@@ -107,7 +107,7 @@ export default function FeatureCarousel() {
               <div className="relative z-10">
                 <Landmark className="mb-1.5 h-4 w-4 text-[#F5B7BD]" />
                 <p className="text-xs font-semibold">Fort Pilar</p>
-                <p className="text-[11px] text-white/75">Zamboanga Heritage</p>
+                <p className="text-[11px] text-white/75">Brgy. Rio Hondo</p>
               </div>
             </div>
 
@@ -120,23 +120,27 @@ export default function FeatureCarousel() {
                 Validated at WMSU
               </h2>
               <p className="mx-auto mt-3 max-w-md text-sm text-black/55">
-                Developed at Western Mindanao State University under the Wadhwani Foundation Venture
-                Viability program.
+                Developed at Western Mindanao State University (Brgy. Baliwasan) under the Wadhwani
+                Foundation Venture Viability program.
               </p>
             </div>
 
             {/* Right Floating Architectural Photo Card */}
             <div className="relative hidden h-48 overflow-hidden rounded-2xl border border-black/10 bg-[#0B0D0E] text-white shadow-md md:flex md:flex-col md:justify-end p-4">
               <img
-                src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=800&q=80"
-                alt="Zamboanga Peninsula Coast"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Western_Mindanao_State_University_College_of_Teacher_Education_(Normal_Road,_Baliwasan,_Zamboanga_City;_10-06-2023).jpg?width=800"
+                alt="Western Mindanao State University in Barangay Baliwasan, Zamboanga City"
+                onError={(e) => {
+                  e.currentTarget.src =
+                    'https://commons.wikimedia.org/wiki/Special:FilePath/Zamboanga_City_Hall_front_(NS_Valderosa,_Zamboanga_City;_04-18-2024).jpg?width=800';
+                }}
                 className="absolute inset-0 h-full w-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
               <div className="relative z-10">
                 <Compass className="mb-1.5 h-4 w-4 text-[#F5B7BD]" />
-                <p className="text-xs font-semibold">Zamboanga Peninsula</p>
-                <p className="text-[11px] text-white/75">Dipolog • Dapitan • Pagadian</p>
+                <p className="text-xs font-semibold">WMSU Campus</p>
+                <p className="text-[11px] text-white/75">Brgy. Baliwasan</p>
               </div>
             </div>
           </div>

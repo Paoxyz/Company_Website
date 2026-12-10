@@ -4,24 +4,24 @@ import { MapPin, Star, CheckCircle2 } from 'lucide-react';
 const STEP_PHOTOS = [
   {
     primary:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Zamboanga_City_Hall_2018.jpg/1280px-Zamboanga_City_Hall_2018.jpg',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Zamboanga_City_Hall_front_(NS_Valderosa,_Zamboanga_City;_04-18-2024).jpg?width=1000',
     fallback:
-      'https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1000&q=80',
-    alt: 'Zamboanga City destination',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Paseo_del_Mar-_Zamboanga_City.JPG?width=1000',
+    alt: 'Zamboanga City Hall in Barangay Zone IV',
   },
   {
     primary:
-      'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=80',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Fort_Pilar_Paseo_Del_Mar_bay_view_sunrise_(NS_Valderosa,_Zamboanga_City;_10-11-2023).jpg?width=1000',
     fallback:
-      'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80',
-    alt: 'Local dining and verified vendors',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Paseo_del_Mar-_Zamboanga_City.JPG?width=1000',
+    alt: 'Paseo del Mar waterfront in Zamboanga City',
   },
   {
     primary:
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Sta._Cruz_Sand_Bar.jpg?width=1000',
     fallback:
-      'https://images.unsplash.com/photo-1540202404-a2f29016b523?auto=format&fit=crop&w=1000&q=80',
-    alt: 'Philippine coastal adventure',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Isla_Great_Santa_Cruz.JPG?width=1000',
+    alt: 'Great Santa Cruz Island pink sandbar in Barangay Santa Cruz',
   },
 ];
 

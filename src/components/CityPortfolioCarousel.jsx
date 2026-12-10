@@ -55,12 +55,12 @@ export default function CityPortfolioCarousel() {
         <div className="mb-10 flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
             <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[#C81E2E]">
-              Philippine Corridors
+              Zamboanga City Barangays
             </span>
             <h2 className="mt-2 text-3xl sm:text-5xl font-medium leading-[1.1] tracking-[-0.03em]">
-              From Zamboanga City across
+              Authentic landmarks across
               <br />
-              the Philippines.
+              Zamboanga&apos;s barangays.
             </h2>
           </div>
 

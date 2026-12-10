@@ -220,18 +220,6 @@ export const FAQ_ITEMS = [
 export const FOUNDERS_DATA = [
   {
     id: 1,
-    name: 'Eric Fermo',
-    role: 'Co-Founder & CSE Lead',
-    bio: 'Leads WonderFilled venture strategy, local vendor partnerships, and product vision in Zamboanga City.',
-    image: '/images/eric-fermo.jpg',
-    highlights: [
-      'Leads venture strategy, go-to-market execution, and Zamboanga vendor onboarding.',
-      'Spearheaded problem & prototype validation under the Wadhwani Foundation program.',
-      'BS Computer Science & Engineering, Western Mindanao State University.',
-    ],
-  },
-  {
-    id: 2,
     name: 'Paolo Garcia',
     role: 'Co-Founder & Systems Engineer (CSE)',
     bio: 'Architects the interactive discovery map, open-source platform stack, and scalable web infrastructure.',
@@ -239,6 +227,18 @@ export const FOUNDERS_DATA = [
     highlights: [
       'Architects the interactive discovery map, frontend experience, and lean web stack.',
       'Uses open-source tooling to keep operational costs low for small local operators.',
+      'BS Computer Science & Engineering, Western Mindanao State University.',
+    ],
+  },
+  {
+    id: 2,
+    name: 'Eric Fermo',
+    role: 'Co-Founder & CSE Lead',
+    bio: 'Leads WonderFilled venture strategy, local vendor partnerships, and product vision in Zamboanga City.',
+    image: '/images/eric-fermo.jpg',
+    highlights: [
+      'Leads venture strategy, go-to-market execution, and Zamboanga vendor onboarding.',
+      'Spearheaded problem & prototype validation under the Wadhwani Foundation program.',
       'BS Computer Science & Engineering, Western Mindanao State University.',
     ],
   },
@@ -264,16 +264,16 @@ export const HERO_ZAMBOANGA_PHOTO = {
 };
 
 export const MARQUEE_ITEMS = [
-  'Western Mindanao State University',
+  'Brgy. Baliwasan • WMSU',
+  'Brgy. Zone IV • City Hall',
+  'Brgy. Rio Hondo • Fort Pilar',
+  'Brgy. Santa Cruz • Pink Beach',
+  'Brgy. Pasonanca • Natural Park',
+  'Brgy. Taluksangay • Historic Mosque',
+  'Brgy. Sibulao • Merloquet Falls',
+  'Brgy. Upper Calarian • Yakan Village',
   'Wadhwani Foundation',
-  'Zamboanga City',
-  'Dipolog City',
-  'Dapitan City',
-  'Pagadian City',
-  'Metro Manila',
-  'Cebu City',
-  'Davao City',
-  'OpenStreetMap',
+  'Zamboanga Peninsula',
 ];
 
 export const PRINCIPLES_ROWS = [
@@ -309,38 +309,49 @@ export const PRINCIPLES_ROWS = [
 
 export const CITY_BENTO_ITEMS = [
   {
-    id: 'zamboanga-photo',
+    id: 'zone4-cityhall',
     type: 'photo',
-    city: 'Zamboanga City',
-    sector: 'Phase I Launch Hub • Maritime & Heritage',
+    city: 'Brgy. Zone IV (Poblacion)',
+    sector: 'Zamboanga City Hall & Rizal Park',
     image:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Zamboanga_City_Hall_2018.jpg/1280px-Zamboanga_City_Hall_2018.jpg',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Zamboanga_City_Hall_front_(NS_Valderosa,_Zamboanga_City;_04-18-2024).jpg?width=1200',
     fallback:
-      'https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1200&q=80',
-    caption: 'Paseo del Mar, Fort Pilar heritage trails, vinta cruises, and curacha kitchens.',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Paseo_del_Mar-_Zamboanga_City.JPG?width=1200',
+    caption: 'Historic civic heart of Zamboanga City, surrounded by local cafes, heritage plazas, and Paseo del Mar.',
   },
   {
     id: 'zamboanga-solid',
     type: 'solid',
     bg: '#A30B1A',
-    kicker: 'Zamboanga Peninsula',
-    title: 'Direct access to hidden local gems left off mainstream booking sites.',
-    metric: 'Phase I',
-    metricLabel: 'Zamboanga, Dipolog, Dapitan & Pagadian',
+    kicker: 'Phase I Launch Hub',
+    title: 'Mapping Zamboanga City’s barangays to connect travelers with verified local operators.',
+    metric: '98',
+    metricLabel: 'Barangays Across Zamboanga City',
   },
   {
-    id: 'manila-photo',
+    id: 'riohondo-fortpilar',
     type: 'photo',
-    city: 'Metro Manila',
-    sector: 'BGC & Makati • Urban Explorers',
+    city: 'Brgy. Rio Hondo',
+    sector: 'Fort Pilar Shrine & Paseo del Mar',
     image:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Makati_Skyline_from_Mandaluyong.jpg/1280px-Makati_Skyline_from_Mandaluyong.jpg',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Fort_Pilar_(2008).jpg?width=1200',
     fallback:
-      'https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1200&q=80',
-    caption: 'Connecting metropolitan travelers (18–35) seeking authentic regional escapes.',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Fort_Pilar_Altar_of_the_Shrine.jpg?width=1200',
+    caption: '17th-century Spanish fortress, Marian shrine, waterfront dining, and colorful vinta sails.',
   },
   {
-    id: 'manila-solid',
+    id: 'santacruz-island',
+    type: 'photo',
+    city: 'Brgy. Santa Cruz',
+    sector: 'Great Santa Cruz Island (Pink Sand)',
+    image:
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Sta._Cruz_Sand_Bar.jpg?width=1200',
+    fallback:
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Isla_Great_Santa_Cruz.JPG?width=1200',
+    caption: 'World-renowned coralline pink sandbar and lagoon tours led by accredited local boatmen.',
+  },
+  {
+    id: 'market-solid',
     type: 'solid',
     bg: '#161113',
     kicker: 'Market Opportunity',
@@ -349,76 +360,67 @@ export const CITY_BENTO_ITEMS = [
     metricLabel: 'PSA Tourism Satellite Account',
   },
   {
-    id: 'cebu-photo',
+    id: 'taluksangay-mosque',
     type: 'photo',
-    city: 'Cebu City',
-    sector: 'Visayas Corridor • Island Commerce',
+    city: 'Brgy. Taluksangay',
+    sector: 'Historic Taluksangay Mosque',
     image:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Cebu_IT_Park_skyline.jpg/1280px-Cebu_IT_Park_skyline.jpg',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Taluksangay_Mosque_(Zamboanga_City;_10-12-2023).jpg?width=1200',
     fallback:
-      'https://images.unsplash.com/photo-1540202404-a2f29016b523?auto=format&fit=crop&w=1200&q=80',
-    caption: 'Expanding to boutique island stays, heritage walks, and local artisans.',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Taluksangay_river_(Zamboanga_City;_10-12-2023).jpg?width=1200',
+    caption: 'Built in 1885—the oldest mosque in Western Mindanao, celebrating rich Sama-Banguingui heritage.',
   },
   {
-    id: 'cebu-solid',
+    id: 'pasonanca-park',
+    type: 'photo',
+    city: 'Brgy. Pasonanca',
+    sector: 'Pasonanca Natural Park',
+    image:
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Pasonanca_Natural_Park.jpg?width=1200',
+    fallback:
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Pasonanca_Waterfalls.JPG?width=1200',
+    caption: 'Lush watershed sanctuary, iconic tree house, natural pools, and highland nature trails.',
+  },
+  {
+    id: 'lean-solid',
     type: 'solid',
     bg: '#5C0811',
-    kicker: 'Lean Marketplace',
-    title: 'Free for travelers to discover and plan, sustained by a fair commission model.',
+    kicker: 'Accessible Vendor Portal',
+    title: 'Free for travelers to discover Zamboanga, sustained by a fair local commission model.',
     metric: 'Free',
-    metricLabel: 'Zero Fees for Travelers',
+    metricLabel: 'Zero Fees for Explorers',
   },
   {
-    id: 'davao-photo',
+    id: 'sibulao-merloquet',
     type: 'photo',
-    city: 'Davao City',
-    sector: 'Mindanao Growth • Eco & Agro-Tourism',
+    city: 'Brgy. Sibulao',
+    sector: 'Merloquet Falls',
     image:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Davao_City_skyline_2022.jpg/1280px-Davao_City_skyline_2022.jpg',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/MERLOQUET_1.jpg?width=1200',
     fallback:
-      'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80',
-    caption: 'Highland eco-lodges, artisanal farms, and Mindanao coastal operators.',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Marloquet_Falls.jpg?width=1200',
+    caption: 'Majestic two-tiered curtain waterfall along the east coast, supported by local community guides.',
   },
   {
-    id: 'davao-solid',
-    type: 'solid',
-    bg: '#23191B',
-    kicker: 'Verified Network',
-    title: 'Empowering small tourism operators across Mindanao with real digital presence.',
-    metric: '25,000+',
-    metricLabel: 'Target Early Travelers (SOM)',
-  },
-  {
-    id: 'fort-pilar-photo',
+    id: 'calarian-yakan',
     type: 'photo',
-    city: 'Fort Pilar Shrine',
-    sector: 'Zamboanga City • Cultural Landmark',
+    city: 'Brgy. Upper Calarian',
+    sector: 'Yakan Weaving Heritage',
     image:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Fort_Pilar_Zamboanga_City.jpg/1024px-Fort_Pilar_Zamboanga_City.jpg',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Yakan_cloth.jpg?width=1200',
     fallback:
-      'https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=1200&q=80',
-    caption: '17th-century heritage fortress, local candle vendors, and guided cultural walks.',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Fort_Pilar_Paseo_Del_Mar_bay_view_sunrise_(NS_Valderosa,_Zamboanga_City;_10-11-2023).jpg?width=1200',
+    caption: 'Intricate handwoven Yakan textiles crafted by master weavers—preserving ancestral art.',
   },
   {
-    id: 'dipolog-photo',
+    id: 'baliwasan-wmsu',
     type: 'photo',
-    city: 'Dipolog & Dapitan',
-    sector: 'Phase II • Zamboanga del Norte',
+    city: 'Brgy. Baliwasan',
+    sector: 'Western Mindanao State University',
     image:
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Western_Mindanao_State_University_College_of_Teacher_Education_(Normal_Road,_Baliwasan,_Zamboanga_City;_10-06-2023).jpg?width=1200',
     fallback:
-      'https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1200&q=80',
-    caption: 'Sunset Boulevard seafood grills, Rizal Shrine trails, and coastal eco-tours.',
-  },
-  {
-    id: 'pagadian-photo',
-    type: 'photo',
-    city: 'Pagadian Bay',
-    sector: 'Phase III • Zamboanga del Sur',
-    image:
-      'https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1200&q=80',
-    fallback:
-      'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80',
-    caption: 'Overlook homestays, Illana Bay boatmen, and authentic regional dining.',
+      'https://commons.wikimedia.org/wiki/Special:FilePath/Zamboanga_City_Hall_front_(NS_Valderosa,_Zamboanga_City;_04-18-2024).jpg?width=1200',
+    caption: 'Normal Road, Baliwasan—home of WonderFilled and the CSE founders behind LokalLedger.',
   },
 ];
